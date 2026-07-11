@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>桂隐餐厅 | 当季中式融合料理</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="桂隐餐厅首页">
+        <span class="brand-mark">桂</span>
+        <span>桂隐</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#menu">菜单</a>
+        <a href="#story">空间</a>
+        <a href="#reserve">预订</a>
+      </nav>
+      <a class="nav-action" href="#reserve">订位</a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="桂隐餐厅首页首屏">
+        <img
+          class="hero-image"
+          src="assets/restaurant-hero.png"
+          alt="暖光下的现代中式融合餐厅开放厨房与精致餐台"
+        />
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Seasonal Chinese Fusion</p>
+          <h1>桂隐餐厅</h1>
+          <p class="hero-copy">
+            以江南时令为线索，把炭火、汤底与手作点心收进一席从容晚餐。
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#reserve">预约座位</a>
+            <a class="button ghost" href="#menu">浏览菜单</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro-band">
+        <div>
+          <span>18:00 - 23:00</span>
+          <p>晚餐与小酌</p>
+        </div>
+        <div>
+          <span>6 道</span>
+          <p>当季品鉴菜单</p>
+        </div>
+        <div>
+          <span>38 席</span>
+          <p>安静开放式空间</p>
+        </div>
+      </section>
+
+      <section class="section" id="menu">
+        <div class="section-heading">
+          <p class="eyebrow">Signature Plates</p>
+          <h2>今晚推荐</h2>
+        </div>
+        <div class="menu-grid">
+          <article class="dish-card">
+            <img src="assets/dish-duck.png" alt="桂花烟熏鸭胸配陈皮酸梅汁" />
+            <div class="dish-copy">
+              <span class="dish-price">¥168</span>
+              <h3>桂花烟熏鸭胸</h3>
+              <p>低温慢煮后以桂花木轻熏，配陈皮酸梅汁与烤根芹。</p>
+            </div>
+          </article>
+          <article class="dish-card">
+            <img src="assets/dish-noodles.png" alt="龙井虾仁手工宽面" />
+            <div class="dish-copy">
+              <span class="dish-price">¥138</span>
+              <h3>龙井虾仁手工宽面</h3>
+              <p>清炒河虾、龙井茶油与现压宽面，口感清亮而有韧性。</p>
+            </div>
+          </article>
+          <article class="dish-card">
+            <img src="assets/dish-pudding.png" alt="黑芝麻流心豆乳布丁" />
+            <div class="dish-copy">
+              <span class="dish-price">¥96</span>
+              <h3>黑芝麻流心豆乳布丁</h3>
+              <p>温润豆乳、焦糖脆片与微咸黑芝麻酱，收尾不厚重。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="story" id="story">
+        <div class="story-copy">
+          <p class="eyebrow">Dining Room</p>
+          <h2>把烟火气收得更安静</h2>
+          <p>
+            半开放厨房保留火候的节奏，木、石与黄铜让空间更松弛。无论是双人晚餐、
+            小型庆祝，还是吧台独酌，都能保持恰到好处的距离。
+          </p>
+        </div>
+        <div class="story-panel">
+          <div>
+            <strong>推荐座位</strong>
+            <span>吧台 8 席，可近距离观看主厨出餐</span>
+          </div>
+          <div>
+            <strong>酒单</strong>
+            <span>自然酒、黄酒特调与低酒精茶饮</span>
+          </div>
+          <div>
+            <strong>位置</strong>
+            <span>上海市衡山路 128 号一层</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="reserve" id="reserve">
+        <div class="reserve-copy">
+          <p class="eyebrow">Reservation</p>
+          <h2>预订今晚的一席</h2>
+          <p>每日保留少量现场席位。六人以上聚餐可提前沟通菜单与酒水搭配。</p>
+        </div>
+        <form class="reserve-form" aria-label="餐厅预订表单">
+          <label>
+            姓名
+            <input type="text" name="name" placeholder="您的称呼" />
+          </label>
+          <label>
+            日期
+            <input type="date" name="date" />
+          </label>
+          <label>
+            人数
+            <select name="guests">
+              <option>2 位</option>
+              <option>3-4 位</option>
+              <option>5-6 位</option>
+              <option>6 位以上</option>
+            </select>
+          </label>
+          <button type="submit">提交预订</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>桂隐餐厅</span>
+      <span>021-5888-0918</span>
+      <span>上海市衡山路 128 号</span>
+    </footer>
+  </body>
+</html>
